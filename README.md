@@ -1,3 +1,5 @@
+<img width="1400" height="349" alt="image" src="https://github.com/user-attachments/assets/2d2040a5-ae0c-486f-b567-1c53d8269117" />
+
 <h1 align="center">Hi 👋, I'm Marvin Artiga</h1>
 
 <p align="center">
